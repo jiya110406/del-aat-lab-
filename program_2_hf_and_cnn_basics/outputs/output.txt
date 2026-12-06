@@ -1,0 +1,42 @@
+[Hugging Face Hub]
+Loaded dataset split: Dataset({
+    features: ['img', 'label'],
+    num_rows: 100
+})
+Features: {'img': Image(mode=None, decode=True), 'label': ClassLabel(names=['airplane', 'automobile', 'bird', 'cat', 'deer', 'dog', 'frog', 'horse', 'ship', 'truck'])}
+Sample 0 label: 0, image size: (32, 32)
+Loaded Model Card: microsoft/resnet-18
+Model Card Data Tags: ['vision', 'image-classification']
+Model Card Excerpt:
+# ResNet
+
+ResNet model trained on imagenet-1k. It was introduced in the paper [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) and first released in [this repository](https://github.com/KaimingHe/deep-residual-networks). 
+
+Disclaimer: The team releasing ResNet did not write a model card for this model so this model card has been written by the Hugging Face team.
+
+#
+
+[NumPy Conv & MaxPool Shapes]
+Input shape: (32, 32)
+k=3, s=1, p=0 -> (30, 30)
+k=3, s=1, p=1 -> (32, 32)
+k=3, s=2, p=1 -> (16, 16)
+k=5, s=1, p=2 -> (32, 32)
+MaxPool(2x2, s=2) -> (16, 16)
+
+Device for PyTorch CNN: cuda
+Epoch 01 | Train Loss: 1.8828, Acc: 0.3077 | Test Loss: 1.6344, Acc: 0.4195
+Epoch 02 | Train Loss: 1.5035, Acc: 0.4423 | Test Loss: 1.5139, Acc: 0.4445
+Epoch 03 | Train Loss: 1.3631, Acc: 0.5016 | Test Loss: 1.4168, Acc: 0.4840
+Epoch 04 | Train Loss: 1.2363, Acc: 0.5442 | Test Loss: 1.2553, Acc: 0.5465
+Epoch 05 | Train Loss: 1.1367, Acc: 0.5895 | Test Loss: 1.2142, Acc: 0.5505
+Epoch 06 | Train Loss: 1.0267, Acc: 0.6294 | Test Loss: 1.1787, Acc: 0.5750
+Epoch 07 | Train Loss: 0.9265, Acc: 0.6647 | Test Loss: 1.0615, Acc: 0.6160
+Epoch 08 | Train Loss: 0.8376, Acc: 0.7019 | Test Loss: 1.0681, Acc: 0.6340
+Epoch 09 | Train Loss: 0.7456, Acc: 0.7319 | Test Loss: 1.0506, Acc: 0.6335
+Epoch 10 | Train Loss: 0.6699, Acc: 0.7611 | Test Loss: 0.9906, Acc: 0.6635
+Epoch 11 | Train Loss: 0.5797, Acc: 0.7941 | Test Loss: 0.9859, Acc: 0.6675
+Epoch 12 | Train Loss: 0.5006, Acc: 0.8178 | Test Loss: 1.0260, Acc: 0.6685
+Epoch 13 | Train Loss: 0.4290, Acc: 0.8449 | Test Loss: 1.0641, Acc: 0.6690
+Epoch 14 | Train Loss: 0.3583, Acc: 0.8738 | Test Loss: 1.1583, Acc: 0.6625
+Epoch 15 | Train Loss: 0.3080, Acc: 0.8949 | Test Loss: 1.2120, Acc: 0.6455

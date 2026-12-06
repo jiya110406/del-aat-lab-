@@ -1,0 +1,9 @@
+Device: cpu
+[Synthetic Memory T=30] SimpleRNN  Final Acc: 1.0000
+[Synthetic Memory T=30] LSTM       Final Acc: 0.7080
+[Synthetic Memory T=30] GRU        Final Acc: 1.0000
+
+[Gradient Clipping] Max unclipped norm: 32639087338.411 | Max clipped norm (cap=1.0): 1.414
+[SST-2] Single LSTM        | Best Val Acc: 0.7546 | Params: 389,570 | Time: 9.69s
+[SST-2] Stacked LSTM (2L)  | Best Val Acc: 0.7557 | Params: 422,850 | Time: 18.84s
+[SST-2] Bi-LSTM (1L)       | Best Val Acc: 0.7523 | Params: 422,978 | Time: 16.87s

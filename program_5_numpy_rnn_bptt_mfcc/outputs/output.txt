@@ -1,0 +1,16 @@
+[Numerical Gradient Check]
+  W_xh  relative error: 1.24e-10
+  W_hh  relative error: 6.24e-10
+  W_hy  relative error: 1.31e-10
+  b_h   relative error: 1.77e-10
+  b_y   relative error: 1.88e-11
+FSDD MFCC dataset: Train=(800, 20, 13), Test=(200, 20, 13)
+Epoch 05 | Train Loss: 0.1307 | Test Acc: 0.8750
+Epoch 10 | Train Loss: 0.1649 | Test Acc: 0.9800
+Epoch 15 | Train Loss: 0.0323 | Test Acc: 0.9550
+Epoch 20 | Train Loss: 0.0136 | Test Acc: 0.9900
+Epoch 25 | Train Loss: 0.0974 | Test Acc: 0.9900
+Epoch 30 | Train Loss: 0.0005 | Test Acc: 0.9900
+Epoch 35 | Train Loss: 0.0018 | Test Acc: 0.9700
+Epoch 40 | Train Loss: 0.0126 | Test Acc: 0.9850
+Epoch 45 | Train Loss: 0.1049 | Test Acc: 0.9350

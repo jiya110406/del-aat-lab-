@@ -1,0 +1,9 @@
+Device: cuda
+Vocab size: 12002, Train: 12000, Test: 2000
+[Mean-Pool Baseline] Params: 772,548 | Clean Acc: 0.8505 | Spelling-Error Acc: 0.8440
+[Multi-Kernel 1D CNN] Params: 818,244 | Clean Acc: 0.8475 | Spelling-Error Acc: 0.8350
+[Multi-Kernel CNN + Noise Aug] Params: 818,244 | Clean Acc: 0.8475 | Spelling-Error Acc: 0.8490
+
+[Ablation Summary]
+Multi-Kernel CNN vs Mean-Pool (Clean): -0.30%
+Noise Augmentation gain under Spelling Errors: +1.40%
